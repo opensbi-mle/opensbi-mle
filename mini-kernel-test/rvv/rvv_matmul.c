@@ -44,6 +44,8 @@ int main() {
   const int O = 7;
   uint32_t seed = 0xdeadbeef;
   srand(seed);
+  printf("\nBoot from SBI to mini-kernel \n");
+  printf("[opensbi-mle rvv test]: run matmul\n");
 
   // data gen
   double **A = alloc_array_2d(N, O);

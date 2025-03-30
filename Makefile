@@ -17,4 +17,4 @@ build_opensbi:
 # 构建并运行 Demo
 build_demo:
 	@echo "Building and running demo..."
-	cd $(WORK_SPACE)/mini-kernel-test/rvv && make ARCH=riscv64-sbiqemu run TEST=sgemm
+	cd $(WORK_SPACE)/mini-kernel-test/rvv && make ARCH=riscv64-sbiqemu run TEST=matmul

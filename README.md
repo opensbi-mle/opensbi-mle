@@ -39,6 +39,7 @@ make -j`nproc` && make install
 # 安装后运行
 qemu-system-riscv64 --version
 ```
+
 ![alt text](assets/image.png)
 
 ### 构建并运行本项目
@@ -60,6 +61,9 @@ export CROSS_COMPILE=riscv64-unknown-linux-gnu-
 make demo
 ```
 
+运行结果如图
+![init-demo](assets/image-1.png)
+
 #### 单独编译opensbi-mle
 
 ```BASH
@@ -71,7 +75,7 @@ make all PLATFORM=generic PLATFORM_RISCV_XLEN=64 PLATFORM_RISCV_ABI=lp64d PLATFO
 #### 单独测试demo
 
 ```BASH
-# demo
+# demo sgemm, 还有matmul等
 cd mini-kernel-test/rvv
 make ARCH=riscv64-sbiqemu run TEST=sgemm
 ```
