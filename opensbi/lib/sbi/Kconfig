@@ -69,8 +69,4 @@ config SBI_ECALL_SSE
 config SBI_ECALL_MPXY
 	bool "MPXY extension"
 	default y
-
-config SBI_ECALL_ML
-	bool "SBI ML extension"
-	default y
 endmenu

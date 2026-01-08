@@ -87,7 +87,7 @@ void sbi_putc(char ch)
 void sbi_puts(const char *str)
 {
 	unsigned long len = sbi_strlen(str);
-	sbi_printf("TTTT\n");
+
 	spin_lock(&console_out_lock);
 	nputs_all(str, len);
 	spin_unlock(&console_out_lock);
